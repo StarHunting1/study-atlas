@@ -1,6 +1,65 @@
 {
-  "generatedAt": "2026-11-16T05:43:12.639Z",
+  "generatedAt": "2026-11-30T15:40:27.970Z",
   "changes": [
+    {
+      "type": "changed",
+      "id": "govuk-content:/student-visa",
+      "before": {
+        "id": "govuk-content:/student-visa",
+        "sourceId": "govuk-content",
+        "country": "GBR",
+        "field": "visa.official",
+        "label": {
+          "en": "Student visa (GOV.UK)",
+          "ja": "学生ビザ（GOV.UK）"
+        },
+        "value": {
+          "text": "Apply for a Student visa to study in the UK if you're 16 or over - eligibility, extend or switch your visa, how much it costs and how long it takes"
+        },
+        "sourceUrl": "https://www.gov.uk/student-visa",
+        "apiUrl": "https://www.gov.uk/api/content/student-visa",
+        "retrievedAt": "2026-10-13T18:21:23.850Z",
+        "sourcePublishedAt": "2014-01-29T16:10:58+00:00",
+        "sourceUpdatedAt": "2024-10-31T17:00:02+00:00",
+        "evidence": {
+          "path": "description",
+          "quote": "Apply for a Student visa to study in the UK if you're 16 or over - eligibility, extend or switch your visa, how much it costs and how long it takes"
+        },
+        "contentHash": "32f37eaaa6f8f539",
+        "licence": "Open Government Licence v3.0 (GOV.UK default; confirm per page)",
+        "status": "unverified",
+        "review": "human-required"
+      },
+      "after": {
+        "id": "govuk-content:/student-visa",
+        "sourceId": "govuk-content",
+        "country": "GBR",
+        "field": "visa.official",
+        "label": {
+          "en": "Student visa (GOV.UK)",
+          "ja": "学生ビザ（GOV.UK）"
+        },
+        "value": {
+          "text": "Apply for a Student visa to study in the UK if you're 16 or over - eligibility, extend or switch your visa, how much it costs and how long it takes"
+        },
+        "sourceUrl": "https://www.gov.uk/student-visa",
+        "apiUrl": "https://www.gov.uk/api/content/student-visa",
+        "retrievedAt": "2026-11-30T15:40:27.970Z",
+        "sourcePublishedAt": "2014-01-29T16:10:58+00:00",
+        "sourceUpdatedAt": "2024-10-31T17:00:02+00:00",
+        "evidence": {
+          "path": "description",
+          "quote": "Apply for a Student visa to study in the UK if you're 16 or over - eligibility, extend or switch your visa, how much it costs and how long it takes"
+        },
+        "contentHash": "a8a3d70ccc3083a7",
+        "licence": "Open Government Licence v3.0 (GOV.UK default; confirm per page)",
+        "status": "unverified",
+        "review": "human-required"
+      },
+      "fields": [
+        "contentHash"
+      ]
+    },
     {
       "type": "added",
       "id": "ons-private-rents:london:rental-price",
